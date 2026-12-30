@@ -1,1 +1,59 @@
 
+let scoreJoueur = 0;
+let scoreOrdinateur = 0;
+
+function jouer(choixJoueur) {
+
+    let choix = ["pierre", "feuille", "ciseaux"];
+
+    let choixOrdinateur = choix[Math.floor(Math.random() * 3)];
+
+    document.getElementById("joueur").textContent =
+        "Votre choix : " + choixJoueur;
+
+    document.getElementById("ordinateur").textContent =
+        "Choix ordinateur : " + choixOrdinateur;
+
+    let message = "";
+
+    if (choixJoueur === choixOrdinateur) {
+
+        message = "Match nul !";
+
+    } else if (
+        (choixJoueur === "pierre" && choixOrdinateur === "ciseaux") ||
+        (choixJoueur === "feuille" && choixOrdinateur === "pierre") ||
+        (choixJoueur === "ciseaux" && choixOrdinateur === "feuille")
+    ) {
+
+        message = "Bravo ! Vous avez gagné.";
+        scoreJoueur++;
+
+    } else {
+
+        message = "Dommage ! L'ordinateur a gagné.";
+        scoreOrdinateur++;
+
+    }
+
+    document.getElementById("message").textContent = message;
+
+    document.getElementById("scoreJoueur").textContent = scoreJoueur;
+
+    document.getElementById("scoreOrdinateur").textContent = scoreOrdinateur;
+}
+
+function recommencer() {
+
+    scoreJoueur = 0;
+    scoreOrdinateur = 0;
+
+    document.getElementById("scoreJoueur").textContent = 0;
+    document.getElementById("scoreOrdinateur").textContent = 0;
+
+    document.getElementById("joueur").textContent = "Votre choix : -";
+    document.getElementById("ordinateur").textContent = "Choix ordinateur : -";
+
+    document.getElementById("message").textContent = "Faites votre choix !";
+}
+
