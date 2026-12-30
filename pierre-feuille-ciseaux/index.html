@@ -1,1 +1,47 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Pierre - Feuille - Ciseaux</h1>
+
+        <p>Choisissez votre coup :</p>
+
+        <div class="choix">
+            <button onclick="jouer('pierre')">✊ Pierre</button>
+            <button onclick="jouer('feuille')">✋ Feuille</button>
+            <button onclick="jouer('ciseaux')">✌️ Ciseaux</button>
+        </div>
+
+        <div class="resultat">
+            <h2>Résultat</h2>
+
+            <p id="joueur">Votre choix : -</p>
+            <p id="ordinateur">Choix ordinateur : -</p>
+
+            <h3 id="message">Faites votre choix !</h3>
+        </div>
+
+        <div class="score">
+            <p>Votre score : <span id="scoreJoueur">0</span></p>
+            <p>Score ordinateur : <span id="scoreOrdinateur">0</span></p>
+        </div>
+
+        <button class="reset" onclick="recommencer()">Recommencer</button>
+
+    </div>
+
+</body>
+</html>
+
