@@ -1,1 +1,74 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Chez Nous Restaurant</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil">
+        <h2>Bienvenue chez nous !</h2>
+        <p>Découvrez nos délicieux plats préparés avec amour.</p>
+        <a href="#menu" class="btn">Voir notre menu</a>
+    </section>
+
+    <section id="menu">
+        <h2>Notre Menu</h2>
+
+        <div class="plats">
+            <div class="plat">
+                <h3>Pizza</h3>
+                <p>Pizza fromage et tomate</p>
+                <p class="prix">18 DT</p>
+            </div>
+
+            <div class="plat">
+                <h3>Hamburger</h3>
+                <p>Hamburger avec frites</p>
+                <p class="prix">15 DT</p>
+            </div>
+
+            <div class="plat">
+                <h3>Pâtes</h3>
+                <p>Pâtes avec sauce tomate</p>
+                <p class="prix">20 DT</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <p>Adresse : rue de carthage, Tunis, Tunisie</p>
+        <p>Téléphone : +216 71 000 111</p>
+        <p>Email : contact@cheznous.tn</p>
+
+        <form id="contactForm">
+            <input type="text" id="nom" placeholder="Votre nom" required>
+            <input type="email" id="email" placeholder="Votre email" required>
+            <textarea id="message" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+
+        <p id="resultat"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Chez Nous Restaurant</p>
+    </footer>
+
+</body>
+</html>
+
