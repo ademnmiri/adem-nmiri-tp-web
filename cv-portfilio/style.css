@@ -155,25 +155,16 @@ button {
     height: 270px;
     min-width: 270px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #3155a4, #e89b42);
-    padding: 8px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    overflow: hidden;
+    border: 6px solid white;
     box-shadow: 0 8px 25px #ccd2df;
 }
 
-.initiales {
+.photo img {
     width: 100%;
     height: 100%;
-    background-color: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #3155a4;
-    font-size: 65px;
-    font-weight: bold;
+    object-fit: cover;
+    display: block;
 }
 
 /* Sections */
